@@ -37,6 +37,7 @@ R/
   projet_cacao_cafe.R       script complet et reproductible (annexe F du mémoire)
   travail_R_base_SQL.R      R connecté à PostgreSQL : requêtes, stats en niveau, ARDL, écriture dans la base
   etape1_donnees.R … etape6_robustesse.R   les six étapes de l'analyse
+  analyse_sous_periodes.R   modèle par sous-période (2000-2008, 2008-2019, 2020-2026) et tests de rupture
   analyses_complementaires.R  estimation récursive, prévision hors échantillon, figures E2 et E3
   donnees_site.R            calcule les données du site à partir du modèle
   figures_rapport.R         figures du mémoire
@@ -67,6 +68,7 @@ install.packages(c("readxl", "DBI", "RPostgres", "tseries", "urca", "ARDL",
 source("travail_R_base_SQL.R")   # R branché sur la base PostgreSQL
 source("projet_cacao_cafe.R")    # toute l'analyse
 source("analyses_complementaires.R")  # estimation récursive et prévision
+source("analyse_sous_periodes.R")     # sous-périodes et tests de rupture
 ```
 
 ## Données

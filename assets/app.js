@@ -693,6 +693,7 @@ const FILES = [
   ['R/etape4_modelisation_ardl.R', 'Étape 4 · combinaisons de contrôles, auto_ardl, AIC/BIC, test des bornes.'],
   ['R/etape5_resultats.R', 'Étape 5 · long terme, ECM, diagnostics check_*, CUSUM.'],
   ['R/etape6_robustesse.R', 'Étape 6 · robustesse, Toda-Yamamoto, exogénéité faible.'],
+  ['R/analyse_sous_periodes.R', 'Analyse par sous-périodes : modèle estimé sur 2000-2008, 2008-2019 et 2020-2026, tests de rupture (Chow, sup-F, Bai-Perron).'],
   ['R/analyses_complementaires.R', 'Analyses complémentaires : estimation récursive et prévision hors échantillon 2024-2026.'],
   ['R/donnees_site.R', 'Données de ce site : équilibre, multiplicateurs dynamiques, bornes du test.'],
   ['R/figures_rapport.R', 'Figures du mémoire.'],
